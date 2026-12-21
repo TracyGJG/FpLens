@@ -1,5 +1,5 @@
 {
-  "name": "fplens",
+  "name": "@tgjgilmore/fp-lens",
   "version": "1.0.0",
   "description": "A utility function for resolving access to properties deep into objects.",
   "main": "index.js",
