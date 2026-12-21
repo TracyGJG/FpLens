@@ -1,0 +1,13 @@
+{
+  "alpha": "A",
+  "beta": {
+    "gamma": "B.G"
+  },
+  "delta": ["D[0]"],
+  "epsilon": [
+    {
+      "zeta": "E[0].Z"
+    }
+  ],
+  "eta": [["EE[0][0]"]]
+}

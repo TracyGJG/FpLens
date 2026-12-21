@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FP Lens</title>
+  </head>
+  <body>
+    <script type="module">
+      import LENS from './src/FpLens.js';
+      import DATA from './data/data.json' with { type: 'json' };
+      import TESTCASES from './data/tests.json' with { type: 'json' };
+
+      // TEST DATA
+      console.log('\nTest Object');
+      console.log(JSON.stringify(DATA, null, 2));
+
+      // TEST CASES
+      console.table(
+        Object.entries(TESTCASES).map(([desc, args]) => {
+          const lens = LENS(...args);
+          return { desc, args: args.join(), result: lens(DATA) };
+        }),
+      );
+    </script>
+  </body>
+</html>

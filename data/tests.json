@@ -1,0 +1,10 @@
+{
+  "top-level prop": ["alpha"],
+  "child prop 1": ["beta.gamma"],
+  "child prop 2": ["beta", "gamma"],
+  "array prop 1": ["delta[0]"],
+  "array prop 2": ["delta", [0]],
+  "array prop 3": ["delta", 0],
+  "array object prop": ["epsilon", [0], "zeta"],
+  "nested array": ["eta", 0, [0]]
+}
